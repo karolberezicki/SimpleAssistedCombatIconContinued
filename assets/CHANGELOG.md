@@ -2,6 +2,10 @@
 
 Newest first. Entries for 12.0.1.10 to 12.0.7.1 are the changelogs from their CurseForge files. Older files are no longer listed on CurseForge, so their entries come from the original repository's commit history. Dates are CurseForge upload dates where known, otherwise commit dates. Issue numbers refer to the [original repository](https://github.com/katur239/SimpleAssistedCombatIcon).
 
+## 12.1.7.1 (2026-12-02)
+
+- Updated for WoW 12.1.7.
+
 ## 12.1.5.1 (2026-11-24)
 
 Simple Assisted Combat Icon is now maintained by Senoy, with Katur239's blessing.
